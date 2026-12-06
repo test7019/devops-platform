@@ -145,3 +145,7 @@ terraform apply
 ```
 
 Creates namespaces (`apps`, `monitoring`, `argocd`, `sealed-secrets`) and ServiceAccount + RBAC for sample-app. Uses local backend — remote state adds infra overhead not justified for a single-node homelab.
+
+## Release notes
+
+Release notes live in the GitHub Releases page of this repo.
