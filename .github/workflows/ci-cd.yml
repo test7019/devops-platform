@@ -9,9 +9,6 @@ on:
       - 'apps/sample-app/**'
       - '.trivyignore'
       - '.github/workflows/release.yml'
-  pull_request:
-    paths:
-      - 'apps/sample-app/**'
   workflow_dispatch:
 
 permissions: 
